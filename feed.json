@@ -6,13 +6,5 @@
 	"feed_url": "https://blog.weinzierlweb.com/feed.json",
 	"items": [
 		
-			{
-				"id": "http://weinzierl.micro.blog/2026/06/18/test.html",
-				
-				"content_html": "<p>test</p>\n",
-				"content_text": "test\n",
-				"date_published": "2026-06-18T19:05:00+02:00",
-				"url": "https://blog.weinzierlweb.com/2026/06/18/test.html"
-			}
 	]
 }
