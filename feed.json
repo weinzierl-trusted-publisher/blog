@@ -6,5 +6,13 @@
 	"feed_url": "https://blog.weinzierlweb.com/feed.json",
 	"items": [
 		
+			{
+				"id": "http://weinzierl.micro.blog/2026/11/14/160519.html",
+				
+				"content_html": "<img src=\"uploads/2026/69f67e31-e5e1-49ba-bab5-90ef42e79799.png\" width=\"600\" height=\"421\" alt=\"\">\n",
+				"content_text": "<img src=\"uploads/2026/69f67e31-e5e1-49ba-bab5-90ef42e79799.png\" width=\"600\" height=\"421\" alt=\"\">\n",
+				"date_published": "2026-11-14T17:05:19+02:00",
+				"url": "https://blog.weinzierlweb.com/2026/11/14/160519.html"
+			}
 	]
 }
